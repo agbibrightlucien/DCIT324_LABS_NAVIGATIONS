@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Expo & React Native build artifacts
+.expo/
+**/.expo/
+dist/
+**/dist/
+web-build/
+**/web-build/
+expo-env.d.ts
+**/expo-env.d.ts
+
+# Generated Native folders
+ios/
+**/ios/
+android/
+**/android/
+
+# Metro bundler cache & logs
+.metro-health-check*
+**/.metro-health-check*
+
+# Logs & Debugging
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+lerna-debug.*
+*.log
+
+# Environment & Secrets
+.env
+.env*.local
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# IDE & Editor configuration
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+.claude/
+**/.claude/
+.vs/
+*.swp
+*.swo
+
+# OS System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Temporary files & backups
+*.orig.*
+*.tmp
+*.bak
